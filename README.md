@@ -15,3 +15,4 @@ Hi, I'm Dorukhan. This repository is a personal archive of my CTF write-ups, Blu
 | Platform | Challenge / Room | Category | Difficulty | Write-up |
 | :--- | :--- | :--- | :--- | :--- |
 | picoCTF 2025 | PIE TIME | Binary Exploitation | Easy | [Read](./picoctf/pie-time/README.md) |
+| picoCTF 2019 | dont-use-client-side | Web Exploitation | Easy | [Read](./picoctf/dont-use-client-side/README.md) |
